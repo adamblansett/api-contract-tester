@@ -405,3 +405,13 @@ All product names, logos, brands, and registered trademarks mentioned within thi
 ## License
 
 MIT © 2025-2026 [Adam Blansett](https://adamblansett.com)
+
+---
+
+## Production Deployment & Custom Engineering
+
+Need contract-enforced CI gates, API modernization, or stabilization across frontend/backend boundaries?
+
+- **Architecture Case Study:** [https://adamblansett.com/portfolio/api-contract-tester/](https://adamblansett.com/portfolio/api-contract-tester/)
+- **Related Services & Tools:** [Automation & API Integrations](https://adamblansett.com/services/automation-integrations/) · [All Free Engineering Calculators](https://adamblansett.com/tools/)
+- **Next Steps:** [Book a free 30-minute call](https://adamblansett.com/book/) or start with a fixed-scope [48-Hour Codebase Audit ($2,500)](https://adamblansett.com/audit/).
