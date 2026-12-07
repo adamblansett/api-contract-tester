@@ -70,6 +70,14 @@ npm install --save-dev api-contract-tester
 npx api-contract-tester run ./api-tests.json --base-url http://127.0.0.1:3000
 ```
 
+### Model Context Protocol (MCP) Stdio Server
+
+Run `api-contract-tester` as a zero-dependency stdio MCP server exposing `validate_contract_spec`, `import_openapi_spec`, and `run_contract_suite`:
+
+```bash
+npx -y github:adamblansett/api-contract-tester#v0.3.0 --mcp
+```
+
 ---
 
 ## Quick Start

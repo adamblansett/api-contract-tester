@@ -7,6 +7,7 @@ import { runMockServerCommand } from './commands/mock.js';
 import { runRunCommand } from './commands/run.js';
 import { runValidateCommand } from './commands/validate.js';
 import { ExitCode } from '../config/exitCodes.js';
+import { startMcpServer } from '../mcp.js';
 
 const program = new Command();
 
@@ -15,7 +16,7 @@ program
   .description(
     'Production-minded TypeScript CLI that validates HTTP APIs against explicit contracts and detects integration regressions',
   )
-  .version('0.2.0');
+  .version('0.3.0');
 
 program
   .command('run')
@@ -144,4 +145,15 @@ program
     }
   });
 
-program.parse(process.argv);
+program
+  .command('mcp')
+  .description('Start a Model Context Protocol (MCP) JSON-RPC 2.0 stdio server')
+  .action(() => {
+    startMcpServer();
+  });
+
+if (process.argv.includes('--mcp')) {
+  startMcpServer();
+} else {
+  program.parse(process.argv);
+}
