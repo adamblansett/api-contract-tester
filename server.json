@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adamblansett/api-contract-tester",
+  "description": "Declarative Zod/Ajv HTTP contract testing, OpenAPI import, and SSRF-guarded runner.",
+  "repository": {
+    "url": "https://github.com/adamblansett/api-contract-tester",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@adamblansett/api-contract-tester",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "--mcp"
+        }
+      ]
+    }
+  ]
+}

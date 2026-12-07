@@ -1,6 +1,10 @@
 {
-  "name": "api-contract-tester",
+  "name": "@adamblansett/api-contract-tester",
   "version": "0.3.0",
+  "mcpName": "io.github.adamblansett/api-contract-tester",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Production-minded TypeScript CLI that validates HTTP APIs against explicit contracts and detects integration regressions",
   "type": "module",
   "main": "./dist/index.js",
@@ -17,6 +21,8 @@
   "files": [
     "dist",
     "schemas",
+    "smithery.yaml",
+    "server.json",
     "README.md",
     "LICENSE",
     "CHANGELOG.md"
