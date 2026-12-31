@@ -10,6 +10,9 @@
 
 Built for CI/CD pipelines, local development workflows, and automated service verification, it emphasizes **deterministic execution**, **strict security guardrails**, **zero-leak secret redaction**, and **clear diagnostic reporting**.
 
+> **Important Testing Tool Disclaimer (No Production Warranty):**
+> `api-contract-tester` is an automated HTTP contract-validation tool provided **"as is"**, without warranty of any kind, under the MIT License. Passing checks do not guarantee full API correctness, security, or production readiness; validate test targets and outputs in staging before relying on results for production deployment.
+
 ---
 
 ## Key Features
