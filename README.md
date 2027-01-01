@@ -12,6 +12,8 @@ Built for CI/CD pipelines, local development workflows, and automated service ve
 
 > **Important Testing Tool Disclaimer (No Production Warranty):**
 > `api-contract-tester` is an automated HTTP contract-validation tool provided **"as is"**, without warranty of any kind, under the MIT License. Passing checks do not guarantee full API correctness, security, or production readiness; validate test targets and outputs in staging before relying on results for production deployment.
+> **AI & Automated Output Notice:** AI models and automated tools can make mistakes—outputs may be inaccurate, incomplete, outdated, or hallucinated and do not constitute financial, investment, accounting, tax, legal, or other professional advice. Always verify results independently with a qualified professional before acting or relying on them.
+> **No Liability (Use at Your Own Risk):** Neither the author nor any contributors shall be held liable for any direct, indirect, incidental, consequential, financial, or other damages, losses, penalties, or decisions arising from the use of or reliance on this software or its outputs.
 
 ---
 
